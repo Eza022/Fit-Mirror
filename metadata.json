@@ -1,0 +1,6 @@
+{
+  "name": "FitMirror Lite",
+  "description": "High-fashion AI-powered virtual try-on demo application that styles curated catalog outfits directly on custom poses instantly.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

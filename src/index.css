@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom global styles for vintage luxury touch */
+body {
+  font-family: var(--font-sans);
+  background-color: #F9F8F6; /* Luxury linen light off-white */
+  color: #1A1A1A; /* Premium Charcoal black */
+}
+
+/* Scrollbar styles matching editorial tone */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #F1EFEA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4BEB3;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9D9689;
+}
+
+/* Slider transition classes */
+.before-after-slider {
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
